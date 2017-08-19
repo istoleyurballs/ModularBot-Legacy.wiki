@@ -15,7 +15,7 @@ Let's look at this:
 - In the constructor, 3 parameters must be given:
     - The name of the command wich is just the 1st alias.
     - An `EnumSet` of ChannelType that only contains `ChannelType` where the command can be typed, otherwise a exception will be raised.
-    - The [`AccessLevel`](https://github.com/JesusCrie/ModularBot/wiki/Commands#the-different-access-levels) of the command wich is some kind of `Predicate`.
+    - The [`AccessLevel`](https://github.com/JesusCrie/ModularBot/wiki/_new#the-different-access-levels) of the command wich is some kind of `Predicate`.
 
 These are the minimal informations that the framework require but you can set additional stuff like adding more aliases or set a description like this:
 ```java
