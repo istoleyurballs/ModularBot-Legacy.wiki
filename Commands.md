@@ -41,6 +41,8 @@ There are 5 pre-made contexts in ModularBot:
 - `Contexts.PRIVATE`, the command can only be executed by PMs (private messages).
 - `Contexts.NOT_GUILD`, the command can only be executed outside of a guild.
 
+You can of course create you own context, it's just an `EnumSet<ChannelType>`.
+
 ## The differents access levels
 These are object that will be used to determinate if an user has the right to use the attached command.
 
