@@ -29,6 +29,18 @@ public class ExampleCommand extends Command {
 }
 ```
 
+## Defining a context
+Defining a context in Modular means saying in wich channels the command can be executed.
+For example some commands required a guild to be executed properly (moderation commands).
+To do this we will use an `EnumSet` of JDA's `ChannelType`.
+
+There are 5 pre-made contexts in ModularBot:
+- `Contexts.EVERYWHERE`, the command can be executed regardless of the channel type.
+- `Contexts.GUILD`, the command can only be executed in a guild.
+- `Contexts.GROUP`, the command can only be executed in a private group. (wich is impossible, you can't invite a bot in a group).
+- `Contexts.PRIVATE`, the command can only be executed by PMs (private messages).
+- `Contexts.NOT_GUILD`, the command can only be executed outside of a guild.
+
 ## The differents access levels
 These are object that will be used to determinate if an user has the right to use the attached command.
 
