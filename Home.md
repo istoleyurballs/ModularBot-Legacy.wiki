@@ -27,7 +27,7 @@ Now you should have this:
 
 Now click `Create bot user` and confirm.
 
-Congratulations, you have your token ! (this token is outdated)
+Congratulations, you have your token ! (the token on the image is outdated)
 
 ![](http://i.imgur.com/3x4mdOQ.png)
 
