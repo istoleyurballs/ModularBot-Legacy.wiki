@@ -1,4 +1,4 @@
-## Introduction
+## Introduction to patterns
 Let's start with some basics:
 - A `CommandPattern` is an object that represent one way to use the command.
 - A pattern contains an array of `Argument`s and none of them are optional.
@@ -46,3 +46,25 @@ registerPatterns(get, set);
 Notice that we've used `Argument.forString(String)` wich create an argument that match the given string.
 
 For the `set` pattern, we've used `getRepeatable()` to allow the possibility of passing a String with spaces.
+
+### Pattern with no arguments
+You can create patterns with no arguments, just replace the `Argument[]` by `null`.
+
+This pattern will only be triggered when no arguments are given, usefull for help messages.
+
+### Possible conflicts
+When a command is triggered, the patterns are checked in the order given when they are registered, and this can create problems.
+
+For example, here the second pattern is unreachable:
+```java
+registerPatterns(
+        new CommandPattern(new Argument[] {
+                Argument.STRING
+        }, this::onCommand),
+
+        new CommandPattern(new Argument[] {
+                Argument.forString("test")
+        }, this::onTest)
+);
+```
+Here the solution is to flip the 2 patterns but with bigger commands this can be tricky.
