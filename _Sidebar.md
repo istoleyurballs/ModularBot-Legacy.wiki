@@ -1,5 +1,5 @@
 ## Introduction
 - [Getting Started](https://github.com/JesusCrie/ModularBot/wiki)
 ## Command System
-- [Basics]()
+- [Basics](https://github.com/JesusCrie/ModularBot/wiki/1.-Commands-basics)
 - [Patterns]()
