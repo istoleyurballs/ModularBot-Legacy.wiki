@@ -12,7 +12,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.jesus_crie:modularbot:1.0.0'
+    compile 'com.jesus_crie:modularbot:1.0.2'
 }
 ```
 Then, refresh your project and your IDE will automatically download all the dependencies.
