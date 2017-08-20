@@ -1,5 +1,10 @@
 ## Introduction
 - [Getting Started](https://github.com/JesusCrie/ModularBot/wiki)
+- [ModularBuilder]()
+## Custom Handlers
+- [Custom Config]()
+- [Custom Logging]()
+- [Custom Command Handling]()
 ## Command System
 - [Basics](https://github.com/JesusCrie/ModularBot/wiki/1.-Commands-basics)
 - [Patterns](https://github.com/JesusCrie/ModularBot/wiki/2.-Command-patterns)
