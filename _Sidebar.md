@@ -4,7 +4,7 @@
 ## Custom Handlers
 - [Custom Config]()
 - [Custom Logging]()
-- [Custom Command Handling]()
+- [Custom Command Handling](https://github.com/JesusCrie/ModularBot/wiki/1.3-Custom-Command-Handling)
 ## Command System
 - [Basics](https://github.com/JesusCrie/ModularBot/wiki/2.1-Commands-basics)
 - [Patterns](https://github.com/JesusCrie/ModularBot/wiki/2.2-Command-patterns)
