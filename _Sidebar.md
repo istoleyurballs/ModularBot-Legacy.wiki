@@ -2,7 +2,7 @@
 - [Getting Started](https://github.com/JesusCrie/ModularBot/wiki)
 - [ModularBuilder](https://github.com/JesusCrie/ModularBot/wiki/0.1-ModularBuilder)
 ## Custom Handlers
-- [Custom Config]()
+- [Custom Config](https://github.com/JesusCrie/ModularBot/wiki/1.1-Custom-Config)
 - [Custom Logging]()
 - [Custom Command Handling](https://github.com/JesusCrie/ModularBot/wiki/1.3-Custom-Command-Handling)
 ## Command System
