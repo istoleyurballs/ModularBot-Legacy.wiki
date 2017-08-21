@@ -11,7 +11,7 @@
 - [Execution](https://github.com/JesusCrie/ModularBot/wiki/2.3-Executing-a-command)
 ## Templates
 - [Basics]()
-- [Utilization]()
+- [Using templates]()
 ## Audio
 - [TODO]()
 ## Utils
