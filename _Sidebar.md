@@ -1,6 +1,7 @@
 ## Global topics
 - [Getting Started](https://github.com/JesusCrie/ModularBot/wiki)
 - [ModularBuilder](https://github.com/JesusCrie/ModularBot/wiki/0.1-ModularBuilder)
+- [Multi-Threading](https://github.com/JesusCrie/ModularBot/wiki/0.2-Multi-Threading)
 ## Custom Handlers
 - [Custom Config](https://github.com/JesusCrie/ModularBot/wiki/1.1-Custom-Config)
 - [Custom Logging](https://github.com/JesusCrie/ModularBot/wiki/1.2-Custom-Logging)
