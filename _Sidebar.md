@@ -10,10 +10,10 @@
 - [Patterns](https://github.com/JesusCrie/ModularBot/wiki/2.2-Command-patterns)
 - [Execution](https://github.com/JesusCrie/ModularBot/wiki/2.3-Executing-a-command)
 ## Templates
-- [Basics]()
-- [Using templates]()
+- [Basics](https://github.com/JesusCrie/ModularBot/wiki/3.1-Templates-basics)
+- [Using templates](https://github.com/JesusCrie/ModularBot/wiki/3.2-Using-templates)
 ## Audio
 - [TODO]()
 ## Utils
-- [Waiter]()
-- [MiscUtils]()
+- [Waiter](https://github.com/JesusCrie/ModularBot/wiki/5.1-Waiter)
+- [MiscUtils](https://github.com/JesusCrie/ModularBot/wiki/5.2-MiscUtils)
