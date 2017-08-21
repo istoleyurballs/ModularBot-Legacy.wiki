@@ -1,4 +1,4 @@
-## Introduction
+## Global topics
 - [Getting Started](https://github.com/JesusCrie/ModularBot/wiki)
 - [ModularBuilder](https://github.com/JesusCrie/ModularBot/wiki/0.1-ModularBuilder)
 ## Custom Handlers
