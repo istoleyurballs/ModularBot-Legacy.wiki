@@ -17,4 +17,4 @@
 - [TODO]()
 ## Utils
 - [Using the Waiter](https://github.com/JesusCrie/ModularBot/wiki/5.1-Waiter)
-- [Miscellaneous Utils](https://github.com/JesusCrie/ModularBot/wiki/5.2-MiscUtils)
+- [Miscellaneous Utils](https://github.com/JesusCrie/ModularBot/wiki/5.2-Miscellaneous-Utils)
