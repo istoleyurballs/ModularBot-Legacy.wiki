@@ -7,7 +7,7 @@ First, you need to create a java project with gradle (or maven) and put these li
 repositories {
     jcenter()
     maven {
-        url 'http://spacecookies.bintray.com/generic'
+        url 'https://dl.bintray.com/spacecookie/generic'
     }
 }
 
